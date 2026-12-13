@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 228" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">Wesley Wei (tfrain) — Computing History and Technical Writing</title>
+  <desc id="desc">UNIX manual and punched-tape inspired profile header for Wesley Wei.</desc>
+
+  <rect x="0.5" y="0.5" width="839" height="227" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Top UNIX man(1) header bar -->
+  <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" font-style="normal" fill="#e6edf3">TFRAIN(1)</text>
+  <text x="420" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" font-style="normal" fill="#6e7681">COMPUTING HISTORY &amp; TECHNICAL WRITING</text>
+  <text x="812" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" font-style="normal" fill="#6e7681">UPDATED 2026-12-11</text>
+
+  <line x1="28" y1="44" x2="812" y2="44" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Left editorial title & metadata -->
+  <text x="28" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700" font-style="normal" fill="#e6edf3">Wesley Wei</text>
+  <text x="28" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" font-style="normal" fill="#8b949e">Writing the history of computing — architectures,</text>
+  <text x="28" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" font-style="normal" fill="#8b949e">engineering bets, and the people behind the machines.</text>
+
+  <text x="28" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" font-style="normal" fill="#6e7681">PUBLICATION</text>
+  <text x="128" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" font-style="normal" fill="#e6edf3">Programmer's Career</text>
+
+  <text x="28" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" font-style="normal" fill="#6e7681">STATUS</text>
+  <circle cx="133" cy="190" r="3.5" fill="#3fb950"/>
+  <text x="144" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" font-style="normal" fill="#8b949e">Active · Auto-synced from Medium RSS</text>
+
+  <!-- Right 7-bit ASCII punched paper tape ("tfrain") -->
+  <rect x="612" y="62" width="200" height="142" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <circle cx="642" cy="82" r="3.4" fill="#e6edf3"/>
+  <circle cx="642" cy="95" r="3.4" fill="#e6edf3"/>
+  <circle cx="642" cy="108" r="3.4" fill="#e6edf3"/>
+  <circle cx="642" cy="121" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="642" cy="145" r="3.4" fill="#e6edf3"/>
+  <circle cx="642" cy="158" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="642" cy="171" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="642" cy="133" r="1.5" fill="#6e7681"/>
+  <text x="642" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" font-style="normal" fill="#6e7681">t</text>
+  <circle cx="670" cy="82" r="3.4" fill="#e6edf3"/>
+  <circle cx="670" cy="95" r="3.4" fill="#e6edf3"/>
+  <circle cx="670" cy="108" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="670" cy="121" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="670" cy="145" r="3.4" fill="#e6edf3"/>
+  <circle cx="670" cy="158" r="3.4" fill="#e6edf3"/>
+  <circle cx="670" cy="171" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="670" cy="133" r="1.5" fill="#6e7681"/>
+  <text x="670" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" font-style="normal" fill="#6e7681">f</text>
+  <circle cx="698" cy="82" r="3.4" fill="#e6edf3"/>
+  <circle cx="698" cy="95" r="3.4" fill="#e6edf3"/>
+  <circle cx="698" cy="108" r="3.4" fill="#e6edf3"/>
+  <circle cx="698" cy="121" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="698" cy="145" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="698" cy="158" r="3.4" fill="#e6edf3"/>
+  <circle cx="698" cy="171" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="698" cy="133" r="1.5" fill="#6e7681"/>
+  <text x="698" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" font-style="normal" fill="#6e7681">r</text>
+  <circle cx="726" cy="82" r="3.4" fill="#e6edf3"/>
+  <circle cx="726" cy="95" r="3.4" fill="#e6edf3"/>
+  <circle cx="726" cy="108" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="726" cy="121" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="726" cy="145" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="726" cy="158" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="726" cy="171" r="3.4" fill="#e6edf3"/>
+  <circle cx="726" cy="133" r="1.5" fill="#6e7681"/>
+  <text x="726" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" font-style="normal" fill="#6e7681">a</text>
+  <circle cx="754" cy="82" r="3.4" fill="#e6edf3"/>
+  <circle cx="754" cy="95" r="3.4" fill="#e6edf3"/>
+  <circle cx="754" cy="108" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="754" cy="121" r="3.4" fill="#e6edf3"/>
+  <circle cx="754" cy="145" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="754" cy="158" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="754" cy="171" r="3.4" fill="#e6edf3"/>
+  <circle cx="754" cy="133" r="1.5" fill="#6e7681"/>
+  <text x="754" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" font-style="normal" fill="#6e7681">i</text>
+  <circle cx="782" cy="82" r="3.4" fill="#e6edf3"/>
+  <circle cx="782" cy="95" r="3.4" fill="#e6edf3"/>
+  <circle cx="782" cy="108" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="782" cy="121" r="3.4" fill="#e6edf3"/>
+  <circle cx="782" cy="145" r="3.4" fill="#e6edf3"/>
+  <circle cx="782" cy="158" r="3.4" fill="#e6edf3"/>
+  <circle cx="782" cy="171" r="3.0" fill="none" stroke="#30363d" stroke-width="1"/>
+  <circle cx="782" cy="133" r="1.5" fill="#6e7681"/>
+  <text x="782" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" font-style="normal" fill="#6e7681">n</text>
+</svg>
