@@ -2,7 +2,7 @@ name: Sync Medium Essays
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "23 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:

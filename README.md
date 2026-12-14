@@ -19,7 +19,7 @@
 <sub>Nobody had asked the man to forward the patch email. The CEO kept an $18M pension</sub>
 <!-- MEDIUM_ARTICLES:END -->
 
-<sub>Synced daily from <a href="https://medium.com/feed/@wesley-wei">Medium RSS</a> · Complete archive on <a href="https://medium.com/@wesley-wei">Medium</a></sub>
+<sub>Synced automatically from <a href="https://medium.com/feed/@wesley-wei">Medium RSS</a> · Complete archive on <a href="https://medium.com/@wesley-wei">Medium</a></sub>
 
 ---
 
