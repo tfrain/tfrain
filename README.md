@@ -9,14 +9,14 @@
 ### `LATEST DISPATCHES`
 
 <!-- MEDIUM_ARTICLES:START -->
+`2026-12-15` &nbsp; **[Netscape Told 8 Million Users Their Shopping Was Safe. Two Students Broke It in Under a Minute](https://medium.com/programmers-career/netscape-told-8-million-users-their-shopping-was-safe-two-students-broke-it-in-under-a-minute-f452baa08194)**<br>
+<sub>In 1995 its keys came from the time of day. Both were three weeks into grad school</sub>
+
 `2026-12-13` &nbsp; **[Unisys Charged GIF Software 15 Cents a Copy. Thomas Boutell Drafted a Free Rival Six Days Later.](https://medium.com/programmers-career/unisys-charged-gif-software-15-cents-a-copy-thomas-boutell-drafted-a-free-rival-six-days-later-13aa48bd2a76)**<br>
 <sub>Donald Knuth said patents left programmers two choices. They found a third, and the patent holder took credit.</sub>
 
 `2026-12-11` &nbsp; **[Apple Dropped IBM’s Chip Over Power Use. Its Own Chips Now Run on IBM’s Old Idea](https://medium.com/programmers-career/apple-dropped-ibms-chip-over-power-use-its-own-chips-now-run-on-ibm-s-old-idea-c115fef3337e)**<br>
 <sub>The trick was a shorter instruction set, drawn up in 1974 for a telephone switch nobody built.</sub>
-
-`2026-12-09` &nbsp; **[Equifax’s Bosses Retired After the 147 Million-Record Breach. The Executive It Blamed Was Fired](https://medium.com/programmers-career/equifaxs-bosses-retired-after-the-147-million-record-breach-the-executive-it-blamed-was-fired-e191d59de31d)**<br>
-<sub>Nobody had asked the man to forward the patch email. The CEO kept an $18M pension</sub>
 <!-- MEDIUM_ARTICLES:END -->
 
 <sub>Synced automatically from <a href="https://medium.com/feed/@wesley-wei">Medium RSS</a> · Complete archive on <a href="https://medium.com/@wesley-wei">Medium</a></sub>
