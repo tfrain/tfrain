@@ -9,14 +9,14 @@
 ### `LATEST DISPATCHES`
 
 <!-- MEDIUM_ARTICLES:START -->
+`2026-12-17` &nbsp; **[Linux Took Back Google’s Fork. Google Called a Fork of Android an Act of War](https://medium.com/programmers-career/linux-took-back-googles-fork-google-called-a-fork-of-android-an-act-of-war-2bc79f093076)**<br>
+<sub>Acer cancelled a phone launch in 2012. Europe&#x27;s €4.125 billion fine stood in 2026.</sub>
+
 `2026-12-15` &nbsp; **[Netscape Told 8 Million Users Their Shopping Was Safe. Two Students Broke It in Under a Minute](https://medium.com/programmers-career/netscape-told-8-million-users-their-shopping-was-safe-two-students-broke-it-in-under-a-minute-f452baa08194)**<br>
 <sub>In 1995 its keys came from the time of day. Both were three weeks into grad school</sub>
 
 `2026-12-13` &nbsp; **[Unisys Charged GIF Software 15 Cents a Copy. Thomas Boutell Drafted a Free Rival Six Days Later.](https://medium.com/programmers-career/unisys-charged-gif-software-15-cents-a-copy-thomas-boutell-drafted-a-free-rival-six-days-later-13aa48bd2a76)**<br>
 <sub>Donald Knuth said patents left programmers two choices. They found a third, and the patent holder took credit.</sub>
-
-`2026-12-11` &nbsp; **[Apple Dropped IBM’s Chip Over Power Use. Its Own Chips Now Run on IBM’s Old Idea](https://medium.com/programmers-career/apple-dropped-ibms-chip-over-power-use-its-own-chips-now-run-on-ibm-s-old-idea-c115fef3337e)**<br>
-<sub>The trick was a shorter instruction set, drawn up in 1974 for a telephone switch nobody built.</sub>
 <!-- MEDIUM_ARTICLES:END -->
 
 <sub>Synced automatically from <a href="https://medium.com/feed/@wesley-wei">Medium RSS</a> · Complete archive on <a href="https://medium.com/@wesley-wei">Medium</a></sub>
