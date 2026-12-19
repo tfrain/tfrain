@@ -9,14 +9,14 @@
 ### `LATEST DISPATCHES`
 
 <!-- MEDIUM_ARTICLES:START -->
+`2026-12-19` &nbsp; **[Bitcoin Is Worth $900 Billion. Newsweek Pinned It on a 64-Year-Old Who Had Just Learned the Word](https://medium.com/programmers-career/bitcoin-is-worth-900-billion-newsweek-pinned-it-on-a-64-year-old-who-had-just-learned-the-word-37f9266718bc)**<br>
+<sub>Its reporter read one sentence as a confession. Strangers later sent him 47.9 bitcoins to say sorry</sub>
+
 `2026-12-17` &nbsp; **[Linux Took Back Google’s Fork. Google Called a Fork of Android an Act of War](https://medium.com/programmers-career/linux-took-back-googles-fork-google-called-a-fork-of-android-an-act-of-war-2bc79f093076)**<br>
 <sub>Acer cancelled a phone launch in 2012. Europe&#x27;s €4.125 billion fine stood in 2026.</sub>
 
 `2026-12-15` &nbsp; **[Netscape Told 8 Million Users Their Shopping Was Safe. Two Students Broke It in Under a Minute](https://medium.com/programmers-career/netscape-told-8-million-users-their-shopping-was-safe-two-students-broke-it-in-under-a-minute-f452baa08194)**<br>
 <sub>In 1995 its keys came from the time of day. Both were three weeks into grad school</sub>
-
-`2026-12-13` &nbsp; **[Unisys Charged GIF Software 15 Cents a Copy. Thomas Boutell Drafted a Free Rival Six Days Later.](https://medium.com/programmers-career/unisys-charged-gif-software-15-cents-a-copy-thomas-boutell-drafted-a-free-rival-six-days-later-13aa48bd2a76)**<br>
-<sub>Donald Knuth said patents left programmers two choices. They found a third, and the patent holder took credit.</sub>
 <!-- MEDIUM_ARTICLES:END -->
 
 <sub>Synced automatically from <a href="https://medium.com/feed/@wesley-wei">Medium RSS</a> · Complete archive on <a href="https://medium.com/@wesley-wei">Medium</a></sub>
