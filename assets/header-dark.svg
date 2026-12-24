@@ -25,7 +25,7 @@
 
   <text x="28" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" font-style="normal" fill="#6e7681">SIGNAL</text>
   <circle cx="118.5" cy="199" r="3.5" fill="#3fb950"/>
-  <text x="129" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" font-style="normal" fill="#8b949e">911 contributions / 12m · 14 public repos</text>
+  <text x="129" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" font-style="normal" fill="#8b949e">912 contributions / 12m · 14 public repos</text>
 
   <!-- Right 7-bit ASCII punched paper tape ("tfrain") -->
   <rect x="612" y="58" width="200" height="148" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
@@ -114,7 +114,7 @@
 
   <!-- 26-week contribution pulse -->
   <text x="520" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" font-style="normal" fill="#6e7681">PULSE · 26W</text>
-  <text x="812" y="236" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" font-style="normal" fill="#6e7681">821 events</text>
+  <text x="812" y="236" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" font-style="normal" fill="#6e7681">822 events</text>
   <rect x="520.00" y="263.50" width="8.0" height="3.50" rx="1.5" fill="#0e4429"/>
   <rect x="531.36" y="263.50" width="8.0" height="3.50" rx="1.5" fill="#0e4429"/>
   <rect x="542.72" y="257.02" width="8.0" height="9.98" rx="1.5" fill="#006d32"/>
@@ -140,5 +140,5 @@
   <rect x="769.92" y="254.07" width="8.0" height="12.93" rx="1.5" fill="#006d32"/>
   <rect x="781.28" y="253.21" width="8.0" height="13.79" rx="1.5" fill="#006d32"/>
   <rect x="792.64" y="258.63" width="8.0" height="8.37" rx="1.5" fill="#0e4429"/>
-  <rect x="804.00" y="257.81" width="8.0" height="9.19" rx="1.5" fill="#006d32"/>
+  <rect x="804.00" y="257.61" width="8.0" height="9.39" rx="1.5" fill="#006d32"/>
 </svg>
