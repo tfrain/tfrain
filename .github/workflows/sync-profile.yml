@@ -1,15 +1,15 @@
-name: Sync Medium Essays
+name: Sync GitHub Profile
 
 on:
   schedule:
-    - cron: "23 0,6,12,18 * * *"
+    - cron: "17 1 * * 1"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: sync-medium-essays
+  group: sync-github-profile
   cancel-in-progress: true
 
 jobs:
@@ -24,17 +24,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync latest Medium essays and update headers
-        run: python3 scripts/sync_medium.py
+      - name: Sync GitHub telemetry and regenerate SVG headers
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_profile.py
 
       - name: Commit and push if changed
         run: |
-          if git diff --quiet README.md assets/; then
+          if git diff --quiet assets/; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/header-light.svg assets/header-dark.svg
-          git commit -m "chore: sync latest Medium essays"
+          git add assets/header-light.svg assets/header-dark.svg
+          git commit -m "chore: sync GitHub profile telemetry"
           git push
